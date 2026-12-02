@@ -19,7 +19,7 @@ I'm Tony. I build Solidity smart contracts, Python backends and AI workflows. My
 ```python
 tony = {
     "based_in": "Castellón, Spain",
-    "building_now": "Smart contract testing with Foundry",
+    "building_now": "NFTs and tokenization with Foundry",
     "working_with": ["Solidity", "Foundry", "Python", "FastAPI"],
     "interests": ["DeFi", "tokenization", "AI agents"],
 }
@@ -27,9 +27,15 @@ tony = {
 
 ## 🚀 Latest Project
 
-### 🔒 Staking App · Tested with Foundry
+### 🖼️ NFT Collection · ERC-721 on Arbitrum One
 
-![Completed](https://img.shields.io/badge/Completed-2EA44F?style=for-the-badge) ![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white) ![Foundry](https://img.shields.io/badge/Foundry-4A4A4A?style=for-the-badge) ![OpenZeppelin](https://img.shields.io/badge/OpenZeppelin-4E5EE4?style=for-the-badge&logo=openzeppelin&logoColor=white)
+![Completed](https://img.shields.io/badge/Completed-2EA44F?style=for-the-badge) ![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white) ![Foundry](https://img.shields.io/badge/Foundry-4A4A4A?style=for-the-badge) ![OpenZeppelin](https://img.shields.io/badge/OpenZeppelin-4E5EE4?style=for-the-badge&logo=openzeppelin&logoColor=white) ![IPFS](https://img.shields.io/badge/IPFS-65C2CB?style=for-the-badge&logo=ipfs&logoColor=white)
+
+An ERC-721 collection of 2 NFTs, deployed and verified on Arbitrum One. Each `tokenURI` points to a JSON file on IPFS that links to the image. I wrote the 12 Foundry tests myself (100% coverage of the contract), and I broke the contract on purpose 4 ways to check that they fail when they should. The README tells the story of a typo (`atributes`) that cost me a redeploy.
+
+[**View repository**](https://github.com/tonyrodriguez-dev/nft-collection-foundry) · [**Tests**](https://github.com/tonyrodriguez-dev/nft-collection-foundry/blob/main/test/BANFTCollection.t.sol) · [**Contract on Arbiscan**](https://arbiscan.io/address/0xce36128cc5906c9585645947fd82bff90549754f#code) · [**NFT on OpenSea**](https://opensea.io/item/arbitrum/0xce36128cc5906c9585645947fd82bff90549754f/0)
+
+### 🔒 Previous project · Staking App
 
 Users deposit a fixed amount of an ERC-20 token and claim an ETH reward each time a staking period passes. The owner funds the rewards. The suite has 18 tests and 100% coverage, with time travel (`vm.warp`), several simulated users and CI on GitHub Actions.
 
