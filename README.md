@@ -19,7 +19,7 @@ I'm Tony. I build Solidity smart contracts, Python backends and AI workflows. My
 ```python
 tony = {
     "based_in": "Castellón, Spain",
-    "building_now": "NFTs and tokenization with Foundry",
+    "latest_project": "ERC-721 NFT collection on Arbitrum One",
     "working_with": ["Solidity", "Foundry", "Python", "FastAPI"],
     "interests": ["DeFi", "tokenization", "AI agents"],
 }
